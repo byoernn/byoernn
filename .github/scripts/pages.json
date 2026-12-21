@@ -1,0 +1,58 @@
+{
+  "_hinweis": "Optionale Angaben je Repo (title, emoji, text, cloudflare). Ohne Eintrag kommen Name und Beschreibung von GitHub. 'extra' sind Seiten ohne GitHub Pages, z. B. Cloudflare. 'exclude' blendet ein Repo aus.",
+  "exclude": [
+    "byoernn"
+  ],
+  "repos": {
+    "stack-td": {
+      "title": "Stack & Siege",
+      "emoji": "🏰",
+      "text": "Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken."
+    },
+    "querschlaeger-space-shooter": {
+      "title": "Querschläger",
+      "emoji": "🚀",
+      "text": "Endlos-Weltraum-Shooter fürs Handy, mit einer Hand spielbar (PWA)."
+    },
+    "godzilla-archiv": {
+      "title": "Godzilla Archiv",
+      "emoji": "🦖",
+      "text": "Alle Godzilla-Filme von 1954 bis heute, direkt im Browser anschauen."
+    },
+    "kalender": {
+      "title": "Kalender im Vergleich",
+      "emoji": "📅",
+      "text": "Gregorianischer Kalender neben einem 13-Monats-Kalender mit 28-Tage-Monaten."
+    },
+    "strompreisrechner": {
+      "title": "Strompreisrechner",
+      "emoji": "⚡",
+      "text": "Stromkosten schnell ausrechnen."
+    },
+    "TestWebComponent": {
+      "title": "Test WebComponent",
+      "emoji": "🧩",
+      "text": "Experiment mit Web Components."
+    }
+  },
+  "extra": [
+    {
+      "title": "Driftholm",
+      "emoji": "🏝️",
+      "text": "Insel-Action-Webspiel: Deine schwebende Insel ist Zuhause, Festung und Schiff zugleich.",
+      "url": "https://driftholm.byoernn.workers.dev/",
+      "host": "Cloudflare",
+      "repo": "https://github.com/byoernn/driftholm",
+      "private": true
+    },
+    {
+      "title": "Wichtel-App",
+      "emoji": "🎁",
+      "text": "Wunschzettel und Wichteln ohne Konto.",
+      "url": "https://wichtel-app.byoernn.workers.dev/",
+      "host": "Cloudflare",
+      "repo": "https://github.com/byoernn/wichtel-app",
+      "private": true
+    }
+  ]
+}
