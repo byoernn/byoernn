@@ -1,14 +1,10 @@
 {
   "_hinweis": "Optionale Angaben je Repo (title, emoji, text, cloudflare). Ohne Eintrag kommen Name und Beschreibung von GitHub. 'extra' sind Seiten ohne GitHub Pages, z. B. Cloudflare. 'exclude' blendet ein Repo aus.",
   "exclude": [
-    "byoernn"
+    "byoernn",
+    "stack-td"
   ],
   "repos": {
-    "stack-td": {
-      "title": "Stack & Siege",
-      "emoji": "🏰",
-      "text": "Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken."
-    },
     "querschlaeger-space-shooter": {
       "title": "Querschläger",
       "emoji": "🚀",
@@ -36,6 +32,14 @@
     }
   },
   "extra": [
+    {
+      "title": "Stack & Siege",
+      "emoji": "🏰",
+      "text": "Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken.",
+      "url": "https://stack-td.byoernn.workers.dev/",
+      "host": "Cloudflare",
+      "repo": "https://github.com/byoernn/stack-td"
+    },
     {
       "title": "Driftholm",
       "emoji": "🏝️",
