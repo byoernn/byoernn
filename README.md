@@ -14,10 +14,10 @@ You can click the Preview link to take a look at your changes.
 <tr>
 <td width="50%" valign="top">
 
-### 🏰 [Stack & Siege](https://byoernn.github.io/stack-td/)
-Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken.
+### 🌐 [bildpuzzelei](https://byoernn.github.io/bildpuzzelei/)
+Bildpuzzelei: Puzzle aus jedem Bild, offline, ohne Upload
 
-[▶ GitHub Pages](https://byoernn.github.io/stack-td/) · [Code](https://github.com/byoernn/stack-td)
+[▶ GitHub Pages](https://byoernn.github.io/bildpuzzelei/) · [Code](https://github.com/byoernn/bildpuzzelei)
 
 </td>
 <td width="50%" valign="top">
@@ -40,22 +40,14 @@ Polyomino-Fallblockspiel mit Pfadsuche und Spielbarkeitsprüfung (DE/EN, PWA)
 </td>
 <td width="50%" valign="top">
 
-### 🚀 [Querschläger](https://byoernn.github.io/querschlaeger-space-shooter/)
-Endlos-Weltraum-Shooter fürs Handy, mit einer Hand spielbar (PWA).
-
-[▶ GitHub Pages](https://byoernn.github.io/querschlaeger-space-shooter/) · [Code](https://github.com/byoernn/querschlaeger-space-shooter)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🦖 [Godzilla Archiv](https://byoernn.github.io/godzilla-archiv/)
 Alle Godzilla-Filme von 1954 bis heute, direkt im Browser anschauen.
 
 [▶ GitHub Pages](https://byoernn.github.io/godzilla-archiv/) · [Code](https://github.com/byoernn/godzilla-archiv)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📅 [Kalender im Vergleich](https://byoernn.github.io/kalender/)
@@ -64,8 +56,6 @@ Gregorianischer Kalender neben einem 13-Monats-Kalender mit 28-Tage-Monaten.
 [▶ GitHub Pages](https://byoernn.github.io/kalender/) · [Code](https://github.com/byoernn/kalender)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧩 [Test WebComponent](https://byoernn.github.io/TestWebComponent/)
@@ -74,12 +64,22 @@ Experiment mit Web Components.
 [▶ GitHub Pages](https://byoernn.github.io/TestWebComponent/) · [Code](https://github.com/byoernn/TestWebComponent)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚡ [Strompreisrechner](https://byoernn.github.io/strompreisrechner/)
 Stromkosten schnell ausrechnen.
 
 [▶ GitHub Pages](https://byoernn.github.io/strompreisrechner/) · [Code](https://github.com/byoernn/strompreisrechner)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏰 [Stack & Siege](https://stack-td.byoernn.workers.dev/)
+Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken.
+
+[▶ Cloudflare](https://stack-td.byoernn.workers.dev/) · [Code](https://github.com/byoernn/stack-td)
 
 </td>
 </tr>
