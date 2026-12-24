@@ -14,28 +14,28 @@ You can click the Preview link to take a look at your changes.
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [truegames-catalog](https://byoernn.github.io/truegames-catalog/)
-Signierter Spielekatalog für TrueGames
-
-[▶ GitHub Pages](https://byoernn.github.io/truegames-catalog/) · [Code](https://github.com/byoernn/truegames-catalog)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🌐 [bildpuzzelei](https://byoernn.github.io/bildpuzzelei/)
 Bildpuzzelei: Puzzle aus jedem Bild, offline, ohne Upload
 
 [▶ GitHub Pages](https://byoernn.github.io/bildpuzzelei/) · [Code](https://github.com/byoernn/bildpuzzelei)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌐 [polimetris](https://byoernn.github.io/polimetris/)
 Polyomino-Fallblockspiel mit Pfadsuche und Spielbarkeitsprüfung (DE/EN, PWA)
 
 [▶ GitHub Pages](https://byoernn.github.io/polimetris/) · [Code](https://github.com/byoernn/polimetris)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [truegames-catalog](https://byoernn.github.io/truegames-catalog/)
+Signierter Spielekatalog für TrueGames
+
+[▶ GitHub Pages](https://byoernn.github.io/truegames-catalog/) · [Code](https://github.com/byoernn/truegames-catalog)
 
 </td>
 <td width="50%" valign="top">
