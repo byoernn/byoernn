@@ -22,40 +22,14 @@ Bildpuzzelei: Puzzle aus jedem Bild, offline, ohne Upload
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [polimetris](https://byoernn.github.io/polimetris/)
-Polyomino-Fallblockspiel mit Pfadsuche und Spielbarkeitsprüfung (DE/EN, PWA)
+### ⚡ [Strompreisrechner](https://byoernn.github.io/strompreisrechner/)
+Stromkosten schnell ausrechnen.
 
-[▶ GitHub Pages](https://byoernn.github.io/polimetris/) · [Code](https://github.com/byoernn/polimetris)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [truegames-catalog](https://byoernn.github.io/truegames-catalog/)
-Signierter Spielekatalog für TrueGames
-
-[▶ GitHub Pages](https://byoernn.github.io/truegames-catalog/) · [Code](https://github.com/byoernn/truegames-catalog)
-
-</td>
-<td width="50%" valign="top">
-
-### 🦖 [Godzilla Archiv](https://byoernn.github.io/godzilla-archiv/)
-Alle Godzilla-Filme von 1954 bis heute, direkt im Browser anschauen.
-
-[▶ GitHub Pages](https://byoernn.github.io/godzilla-archiv/) · [Code](https://github.com/byoernn/godzilla-archiv)
+[▶ GitHub Pages](https://byoernn.github.io/strompreisrechner/) · [Code](https://github.com/byoernn/strompreisrechner)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📅 [Kalender im Vergleich](https://byoernn.github.io/kalender/)
-Gregorianischer Kalender neben einem 13-Monats-Kalender mit 28-Tage-Monaten.
-
-[▶ GitHub Pages](https://byoernn.github.io/kalender/) · [Code](https://github.com/byoernn/kalender)
-
-</td>
 <td width="50%" valign="top">
 
 ### 🧩 [Test WebComponent](https://byoernn.github.io/TestWebComponent/)
@@ -64,16 +38,34 @@ Experiment mit Web Components.
 [▶ GitHub Pages](https://byoernn.github.io/TestWebComponent/) · [Code](https://github.com/byoernn/TestWebComponent)
 
 </td>
+<td width="50%" valign="top">
+
+### 🌐 [truegames-catalog](https://byoernn.github.io/truegames-catalog/)
+Signierter Spielekatalog für TrueGames
+
+[▶ GitHub Pages](https://byoernn.github.io/truegames-catalog/) · [Code](https://github.com/byoernn/truegames-catalog)
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [Strompreisrechner](https://byoernn.github.io/strompreisrechner/)
-Stromkosten schnell ausrechnen.
+### 🦖 [Godzilla Archiv](https://byoernn.github.io/godzilla-archiv/)
+Alle Godzilla-Filme von 1954 bis heute, direkt im Browser anschauen.
 
-[▶ GitHub Pages](https://byoernn.github.io/strompreisrechner/) · [Code](https://github.com/byoernn/strompreisrechner)
+[▶ GitHub Pages](https://byoernn.github.io/godzilla-archiv/) · [Code](https://github.com/byoernn/godzilla-archiv)
 
 </td>
+<td width="50%" valign="top">
+
+### 📅 [Kalender im Vergleich](https://byoernn.github.io/kalender/)
+Gregorianischer Kalender neben einem 13-Monats-Kalender mit 28-Tage-Monaten.
+
+[▶ GitHub Pages](https://byoernn.github.io/kalender/) · [Code](https://github.com/byoernn/kalender)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏰 [Stack & Siege](https://stack-td.byoernn.workers.dev/)
@@ -82,8 +74,6 @@ Tower-Defense-Kartenspiel in 3D: Türme bauen, Stack laden, Welle schicken.
 [▶ Cloudflare](https://stack-td.byoernn.workers.dev/) · [Code](https://github.com/byoernn/stack-td)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🏝️ [Driftholm](https://driftholm.byoernn.workers.dev/)
@@ -92,6 +82,8 @@ Insel-Action-Webspiel: Deine schwebende Insel ist Zuhause, Festung und Schiff zu
 [▶ Cloudflare](https://driftholm.byoernn.workers.dev/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎁 [Wichtel-App](https://wichtel-app.byoernn.workers.dev/)
